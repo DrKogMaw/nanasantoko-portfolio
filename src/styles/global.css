@@ -72,6 +72,8 @@ h1 span { display: block; color: var(--primary); }
 .card-media, .transfer-diagram, .graphic-preview { display: flex; width: 100%; aspect-ratio: 1.8; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; }
 .card-media img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
 .transfer-diagram { justify-content: center; align-items: center; padding: 12%; gap: 8%; background: #20223d; color: #f3f0ff; }
+.transfer-diagram { text-decoration: none; }
+.transfer-diagram:hover, .transfer-diagram:focus-visible { border-color: var(--primary); }
 .graphic-preview { position: relative; align-items: stretch; background: radial-gradient(circle at 85% 20%,rgba(154,122,241,.29),transparent 42%),linear-gradient(135deg,#1e203a,#322653); color: #f5f2ff; text-decoration: none; }
 .graphic-preview::after { content: ''; position: absolute; width: 42%; aspect-ratio: 1; right: -9%; bottom: -43%; border: 1px solid rgba(208,192,255,.34); border-radius: 50%; box-shadow: 0 0 0 25px rgba(208,192,255,.06),0 0 0 52px rgba(208,192,255,.035); }
 .graphic-preview-inner { position: relative; z-index: 1; display: flex; flex-direction: column; justify-content: space-between; width: 100%; min-width: 0; padding: 8%; }
