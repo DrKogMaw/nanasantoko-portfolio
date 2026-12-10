@@ -69,9 +69,16 @@ h1 span { display: block; color: var(--primary); }
 .filter-button.active { background: var(--text); color: var(--bg); }
 .project-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 34px 24px; }
 .project-card { min-width: 0; display: flex; flex-direction: column; }
-.card-media, .transfer-diagram { display: flex; width: 100%; aspect-ratio: 1.8; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; }
+.card-media, .transfer-diagram, .graphic-preview { display: flex; width: 100%; aspect-ratio: 1.8; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; }
 .card-media img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
 .transfer-diagram { justify-content: center; align-items: center; padding: 12%; gap: 8%; background: #20223d; color: #f3f0ff; }
+.graphic-preview { position: relative; align-items: stretch; background: radial-gradient(circle at 85% 20%,rgba(154,122,241,.29),transparent 42%),linear-gradient(135deg,#1e203a,#322653); color: #f5f2ff; text-decoration: none; }
+.graphic-preview::after { content: ''; position: absolute; width: 42%; aspect-ratio: 1; right: -9%; bottom: -43%; border: 1px solid rgba(208,192,255,.34); border-radius: 50%; box-shadow: 0 0 0 25px rgba(208,192,255,.06),0 0 0 52px rgba(208,192,255,.035); }
+.graphic-preview-inner { position: relative; z-index: 1; display: flex; flex-direction: column; justify-content: space-between; width: 100%; min-width: 0; padding: 8%; }
+.graphic-preview-label { color: #cfc4ff; font-size: .7rem; font-weight: 800; letter-spacing: .14em; }
+.graphic-preview strong { max-width: 14ch; font-size: clamp(1.22rem,2vw,1.85rem); line-height: 1.14; letter-spacing: -.035em; }
+.graphic-preview-detail { color: #ded8f4; font-size: .75rem; font-weight: 600; }
+.graphic-preview:hover, .graphic-preview:focus-visible { border-color: var(--primary); }
 .device { display: grid; justify-items: center; gap: 9px; font-size: .8rem; font-weight: 700; }
 .device svg { width: 39px; height: 39px; fill: none; stroke: #c9bdff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .transfer-path { min-width: 65px; flex: 1; display: grid; gap: 7px; text-align: center; color: #dbd4ff; font-size: .7rem; }

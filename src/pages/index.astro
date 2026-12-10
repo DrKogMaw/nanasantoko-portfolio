@@ -7,15 +7,21 @@ const githubUrl = 'https://github.com/DrKogMaw';
 const siteUrl = 'https://nanasantoko.dev/';
 const siteDescription = "Nanasantoko's developer portfolio. Explore desktop tools, learning apps, and web projects.";
 const year = new Date().getFullYear();
-const stack = ['TypeScript', 'Kotlin', 'Angular', 'ASP.NET Core', 'JavaScript', 'Astro'];
+const stack = ['TypeScript', 'Kotlin', 'Angular', 'ASP.NET Core', 'JavaScript', 'Python', 'C#', 'Astro'];
 const projects = [
   { name: 'DeskDrawer Inventory', filter: 'tools', description: 'A local inventory for the things in your desk drawers, with file attachments, photo previews, and portable JSON backups.', tags: ['TypeScript', 'Local storage'], url: 'https://github.com/DrKogMaw/desk-drawer-inventory', detailUrl: '/projects/deskdrawer-inventory/', image: '/projects/deskdrawer-inventory/dark-item-form.png', alt: 'DeskDrawer item editor with quantity, notes, and attachments.' },
   { name: 'ZiAr', filter: 'mobile', description: 'File transfers between a Windows PC and Android phone, or between two phones, over local Wi-Fi with a pairing code.', tags: ['Kotlin', 'Local network'], url: 'https://github.com/DrKogMaw/ZiAr' },
-  { name: 'Ewear', filter: 'storefront', description: 'A clothing storefront with category filters, a persistent shopping bag, phone-based sign-in, and tools for staff to manage products.', tags: ['Angular', 'ASP.NET Core'], url: 'https://github.com/DrKogMaw/ewear', detailUrl: '/projects/ewear/', image: '/projects/ewear/light-hero.png', alt: 'Ewear clothing collection with its warm-toned storefront photography.' },
+  { name: 'Ewear', filter: 'web', description: 'A clothing storefront with category filters, a persistent shopping bag, phone-based sign-in, and tools for staff to manage products.', tags: ['Angular', 'ASP.NET Core'], url: 'https://github.com/DrKogMaw/ewear', detailUrl: '/projects/ewear/', image: '/projects/ewear/light-hero.png', alt: 'Ewear clothing collection with its warm-toned storefront photography.' },
   { name: 'EduSpark', filter: 'edtech', description: 'A local-first reading, spelling, and vocabulary practice app for children ages 6–10, with English and Georgian modes.', tags: ['JavaScript', 'Education'], url: 'https://github.com/DrKogMaw/eduspark', detailUrl: '/projects/eduspark/', image: '/projects/eduspark/typosnap.jpg', alt: 'EduSpark spelling activity with a volcano illustration and letter choices.' },
   { name: 'Credit Compass Georgia', filter: 'tools', description: 'An estimator for how completed university courses may map to Georgian curricula. Results are estimates, not official credit decisions.', tags: ['Curriculum data', 'Planning'], url: 'https://github.com/DrKogMaw/credit-compass-georgia', detailUrl: '/projects/credit-compass-georgia/', image: '/projects/credit-compass-georgia/course-matches.png', alt: 'Credit Compass comparing completed courses with possible matches.' },
+  { name: 'Chessigma Desktop', filter: 'tools', description: 'An offline chess review app with local Stockfish analysis, opening data, and exportable game reports.', tags: ['TypeScript', 'Electron'], url: 'https://github.com/DrKogMaw/chessigma', preview: { label: 'CHESS ANALYSIS', headline: 'Review every move.', detail: 'PGN  /  Stockfish  /  reports' } },
+  { name: 'Phone Control', filter: 'mobile', description: 'A Windows controller that pairs with an Android phone over local Wi-Fi to mirror its screen and use mouse and keyboard input.', tags: ['C#', 'Android'], url: 'https://github.com/DrKogMaw/phone-control', preview: { label: 'DEVICE CONTROL', headline: 'Phone ↔ PC', detail: 'Pair  /  mirror  /  control' } },
+  { name: 'Next Step', filter: 'edtech', description: 'An adaptive JavaScript learning prototype with prerequisite-based topic suggestions, study cycles, and optional cognitive tasks.', tags: ['ASP.NET Core', 'JavaScript'], url: 'https://github.com/DrKogMaw/adaptive-learning-app', preview: { label: 'LEARNING PROTOTYPE', headline: 'Find the next topic.', detail: 'Study  /  review  /  reflect' } },
+  { name: 'Tamada Companion', filter: 'web', description: 'A local-first Georgian supra guide with bilingual toast material, etiquette notes, speech templates, and offline access.', tags: ['JavaScript', 'Offline web app'], url: 'https://github.com/DrKogMaw/tamada-companion', preview: { label: 'GEORGIAN CULTURE', headline: 'A guide to the supra.', detail: 'Toasts  /  etiquette  /  speech' } },
+  { name: 'Tbilisi Hearth', filter: 'web', description: 'A Georgian restaurant website concept with an interactive menu, gallery, wine section, and shopping cart.', tags: ['JavaScript', 'Website'], url: 'https://github.com/DrKogMaw/georgian-restaurant', preview: { label: 'RESTAURANT CONCEPT', headline: 'Explore the menu.', detail: 'Food  /  wine  /  gallery' } },
+  { name: 'Mouse Light & Battery', filter: 'tools', description: 'A Linux utility for the RGB518 mouse that reads battery status and adjusts lighting and side-button mappings.', tags: ['Python', 'GTK'], url: 'https://github.com/DrKogMaw/rgb518-linux', preview: { label: 'LINUX UTILITY', headline: 'Tune your mouse.', detail: 'Battery  /  lighting  /  buttons' } },
 ];
-const filters = [['all', `All (${projects.length})`], ['tools', 'Desktop & tools'], ['mobile', 'Mobile'], ['storefront', 'Storefront'], ['edtech', 'EdTech']];
+const filters = [['all', `All (${projects.length})`], ['tools', 'Desktop & tools'], ['mobile', 'Mobile'], ['web', 'Websites'], ['edtech', 'Learning']];
 ---
 
 <!doctype html>
@@ -47,7 +53,7 @@ const filters = [['all', `All (${projects.length})`], ['tools', 'Desktop & tools
       <section class="hero section-width" aria-labelledby="hero-title">
         <div class="hero-copy">
           <h1 id="hero-title">I build tools for <span>everyday tasks.</span></h1>
-          <p class="hero-description">I'm Nanasantoko. I make desktop, mobile, and web apps for the things people do every day, from sharing files to planning a university transfer.</p>
+          <p class="hero-description">I'm Nanasantoko. I make desktop, mobile, and web apps for everyday tasks, from sharing files and reviewing chess games to learning and course planning.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
             <a class="hero-github" href={githubUrl} target="_blank" rel="noopener noreferrer"><GitHubIcon /> GitHub</a>
@@ -89,7 +95,7 @@ const filters = [['all', `All (${projects.length})`], ['tools', 'Desktop & tools
                 <a class="card-media" href={project.detailUrl} aria-label={`Explore ${project.name}`}>
                   <ProjectImage src={project.image} alt={project.alt} sizes="(max-width: 640px) 92vw, (max-width: 1000px) 46vw, 390px" />
                 </a>
-              ) : (
+              ) : project.name === 'ZiAr' ? (
                 <div class="transfer-diagram" role="img" aria-label="ZiAr connects Windows and Android over local Wi-Fi">
                   <div class="device">
                     <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="7" width="38" height="27" rx="3"/><path d="M16 41h16M24 34v7"/></svg>
@@ -101,6 +107,14 @@ const filters = [['all', `All (${projects.length})`], ['tools', 'Desktop & tools
                     <span>Android</span>
                   </div>
                 </div>
+              ) : (
+                <a class="graphic-preview" href={project.url} target="_blank" rel="noopener noreferrer" aria-label={`View ${project.name} repository on GitHub`}>
+                  <div class="graphic-preview-inner" aria-hidden="true">
+                    <span class="graphic-preview-label">{project.preview.label}</span>
+                    <strong>{project.preview.headline}</strong>
+                    <span class="graphic-preview-detail">{project.preview.detail}</span>
+                  </div>
+                </a>
               )}
               <div class="card-copy">
                 <h3>{project.name}</h3>
@@ -124,7 +138,7 @@ const filters = [['all', `All (${projects.length})`], ['tools', 'Desktop & tools
         <div class="about-panel">
           <div>
             <h2 id="about-title">A little about me</h2>
-            <p>Local storage and file sharing are recurring themes in my work. DeskDrawer keeps inventory on your computer and lets you take a JSON backup with you. ZiAr pairs devices over local Wi-Fi to move files between them.</p>
+            <p>I build practical tools across desktop, mobile, and the web. My projects range from local file sharing and device controls to learning software, chess analysis, and Georgian culture.</p>
           </div>
           <div class="stack">
             <h3>Core stack</h3>
