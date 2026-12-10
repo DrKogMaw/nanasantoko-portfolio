@@ -1,6 +1,6 @@
 # Nanasantoko portfolio
 
-A static Astro portfolio for Nanasantoko. The site includes an introduction, about section, five selected public projects, and a link to the known GitHub profile. Project descriptions are based on their repository READMEs. No contact details have been invented.
+A static Astro portfolio for Nanasantoko. The site includes an introduction, an about section, all 11 public project repositories, and a link to the GitHub profile. Project descriptions are based on repository READMEs or source code. Projects with supplied screenshots have detail pages; the others link to their repositories.
 
 ## Run locally
 
